@@ -21,4 +21,4 @@
 - Machine Logs displays each Mega trace row as a readable checkout timeline. The page requests the maximum supported 1,000 recent log events.
 - No SQL changes are required for this firmware update.
 
-Upload `revamped_final_esp32.ino` from this folder to the ESP32. The Mega's active sketch remains `revamped_final_mega.ino` in the Mega folder; its controller-health transition logging is revision `2026.10.02.2`.
+Upload `revamped_final_esp32.ino` from this folder to the ESP32. The Mega's active sketch is `main_mega.ino` in `Arduino code stuff folder/main_mega`; its controller-health transition logging is revision `2026.10.02.2`.
